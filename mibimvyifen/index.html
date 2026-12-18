@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜臂mv_蜜臂mv推荐频道_蜜臂mv专题与上手指南</title>
+<meta name="description" content="蜜臂mv官方专题站，提供蜜臂mv推荐频道、蜜臂mv高光专题、蜜臂mv上手指南与常见问答，助你快速找到合心意的蜜臂mv内容。">
+<meta name="keywords" content="蜜臂mv,蜜臂mv推荐,蜜臂mv专题,蜜臂mv指南">
+<meta name="author" content="蜜臂mv">
+<meta property="og:title" content="蜜臂mv_蜜臂mv推荐频道_蜜臂mv专题与上手指南">
+<meta property="og:description" content="蜜臂mv官方专题站，提供蜜臂mv推荐频道、蜜臂mv高光专题、蜜臂mv上手指南与常见问答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7b4bd6;
+  --brand-deep:#5a2fb8;
+  --brand-soft:#efe9ff;
+  --accent:#00b3a4;
+  --accent-soft:#e2f7f5;
+  --ink:#2b2440;
+  --ink-2:#5b5476;
+  --line:#e2def0;
+  --bg:#fbfaff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(90,47,184,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.15rem;margin:.6rem 0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6rem}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:.55rem 0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.3rem .7rem;border-radius:999px;font-weight:700;
+}
+
+/* HEADER */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(251,250,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.85rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:var(--shadow);
+}
+.menu{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.menu a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.5rem .95rem;border-radius:999px;font-size:.9rem;font-family:inherit;transition:.18s;
+}
+.btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.btn-primary{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.btn-ghost{background:transparent}
+.burger{display:none;font-size:1.25rem;padding:.35rem .7rem}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem)}
+.hero::before{
+  content:"";position:absolute;inset:-30% -10% auto -10%;height:120%;
+  background:
+    radial-gradient(48% 42% at 18% 12%,rgba(123,75,214,.18),transparent 70%),
+    radial-gradient(42% 38% at 84% 20%,rgba(0,179,164,.16),transparent 70%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);position:relative;
+  background:linear-gradient(160deg,#fff,#f3eeff);
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.94);border-radius:12px;
+  padding:.45rem .8rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow);
+}
+
+/* SECTIONS */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.4rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:linear-gradient(180deg,#fff,#f7f5ff 90%)}
+
+/* CARDS */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  box-shadow:0 2px 10px rgba(90,47,184,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6ccf5}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.95rem}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+
+/* FILTER */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(123,75,214,.15)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:1.05rem}
+.empty{color:var(--ink-2);padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center}
+
+/* FEATURED */
+.feature{
+  display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1rem,3vw,2rem);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1rem,2.6vw,1.6rem);box-shadow:var(--shadow);
+}
+.feature img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.feature-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.like-btn,.fav-btn{cursor:pointer}
+.like-btn[data-liked="true"]{background:#ffe9ec;border-color:#ffb9c4;color:#c8213f}
+.fav-btn[data-faved="true"]{background:var(--accent-soft);border-color:#8fe0d7;color:#00746b}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.65rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  padding:.9rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .plus{transition:transform .2s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;color:var(--ink-2);font-size:.95rem}
+.faq-a p{padding:0 1.1rem 1rem;margin:0}
+
+/* TIMELINE */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.3rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline b{color:var(--brand-deep)}
+
+/* FOOTER */
+footer.site{background:#241c3a;color:#d9d2f0;padding:2.4rem 0 1.4rem;margin-top:1rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.foot-grid h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.35rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* FLOATING */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);cursor:pointer;box-shadow:var(--shadow);font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#241c3a;color:#fff;
+  padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.7rem .6rem;border-bottom:1px solid var(--line);border-radius:0}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="蜜臂mv 首页">
+        <span class="logo-mark" aria-hidden="true">蜜</span>
+        <span>蜜臂mv</span>
+      </a>
+      <ul class="menu" id="menu">
+        <li><a href="#intro" class="active">认识蜜臂mv</a></li>
+        <li><a href="#recommend">推荐频道</a></li>
+        <li><a href="#feature">本周专题</a></li>
+        <li><a href="#guide">实用指南</a></li>
+        <li><a href="#scene">场景与人群</a></li>
+        <li><a href="#news">动态速览</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" id="shareTop" type="button">分享专题</button>
+        <button class="burger btn" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="展开导航">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">蜜臂mv · 内容专题站</span>
+        <h1>蜜臂mv：一份看得懂、用得上的内容导航</h1>
+        <p class="lead">蜜臂mv 把散落在各处的内容整理成清晰的栏目、专题与指南。无论你是第一次接触蜜臂mv，还是想系统梳理蜜臂mv的推荐与精选，这里都提供统一入口、可筛选的清单和讲得明白的说明，让每一次浏览都有明确方向。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#recommend">进入推荐频道</a>
+          <a class="btn" href="#guide">查看上手指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>蜜臂mv精选条目</span></div>
+          <div class="stat"><b>9</b><span>细分内容维度</span></div>
+          <div class="stat"><b>每周</b><span>蜜臂mv专题更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=70" alt="创作者在暖色灯光下整理蜜臂mv内容清单的工作台场景" loading="eager" width="1000" height="688">
+        <figcaption class="hero-badge">蜜臂mv 内容整理</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于蜜臂mv</span>
+        <h2>蜜臂mv 是什么：一个专注整理的内容型品牌</h2>
+        <p>蜜臂mv 以“把内容讲清楚”为出发点，长期维护蜜臂mv推荐清单、蜜臂mv主题专题与蜜臂mv实操指南三类核心内容，帮助读者用更少的时间找到更合适的选择。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">内容结构</span>
+          <h3>清单化的蜜臂mv推荐</h3>
+          <p>蜜臂mv推荐频道按主题、热度与更新频率分层，每条内容都标注清晰标签与要点摘要，读者可以先看标签再决定是否深入，减少无目的的翻找与比较。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">深度视角</span>
+          <h3>专题化的蜜臂mv解读</h3>
+          <p>每周一次的蜜臂mv专题会围绕一个明确主题，把背景、亮点、适用人群与注意事项放在同一篇内容中，形成可以长期参考的知识单元。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">实用落地</span>
+          <h3>流程化的蜜臂mv指南</h3>
+          <p>蜜臂mv指南不做空泛描述，而是拆成准备、挑选、体验、复盘四个环节，每步给出可执行建议，让新读者也能独立完成一次完整体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOMMEND -->
+  <section id="recommend" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">蜜臂mv推荐频道</span>
+        <h2>可筛选的蜜臂mv推荐清单</h2>
+        <p>使用标签与关键词组合筛选，快速定位你想看的蜜臂mv内容类型。输入词会即时过滤下方卡片，清空后可恢复完整清单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="蜜臂mv内容标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="入门" aria-pressed="false">入门</button>
+          <button class="chip" type="button" data-tag="审美" aria-pressed="false">审美</button>
+          <button class="chip" type="button" data-tag="技巧" aria-pressed="false">技巧</button>
+          <button class="chip" type="button" data-tag="装备" aria-pressed="false">装备</button>
+          <button class="chip" type="button" data-tag="案例" aria-pressed="false">案例</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索蜜臂mv内容</label>
+          <input id="searchInput" type="search" placeholder="搜索蜜臂mv内容关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tags="入门 审美">
+          <span class="tagline">入门 · 审美</span>
+          <h3>蜜臂mv第一印象：三种常见风格对照</h3>
+          <p>用并排对照的方式说明蜜臂mv在简洁、层次与氛围三种取向下的差异，帮助新读者建立最初的判断标准，不再凭感觉反复比较。</p>
+        </article>
+        <article class="card" data-tags="技巧 入门">
+          <span class="tagline">技巧 · 入门</span>
+          <h3>蜜臂mv的节奏把控：从缓到稳的三段式</h3>
+          <p>把蜜臂mv的节奏拆为起势、铺陈与收束三段，每段给出可观察的信号点，让节奏判断变成可练习的能力，而不是玄学。</p>
+        </article>
+        <article class="card" data-tags="装备 案例">
+          <span class="tagline">装备 · 案例</span>
+          <h3>蜜臂mv装备清单：够用即止的选择逻辑</h3>
+          <p>结合三组真实使用记录，梳理蜜臂mv相关装备的最低配置与升级顺序，避免一次性投入过多，把预算留给真正影响体验的部分。</p>
+        </article>
+        <article class="card" data-tags="案例 审美">
+          <span class="tagline">案例 · 审美</span>
+          <h3>蜜臂mv案例复盘：一次主题内容的完整建立</h3>
+          <p>从选题、素材收集到最终呈现，完整记录蜜臂mv专题内容的建立过程，包含中途调整的原因，以及复盘时发现的三个改进点。</p>
+        </article>
+        <article class="card" data-tags="技巧 装备">
+          <span class="tagline">技巧 · 装备</span>
+          <h3>蜜臂mv细节处理：容易被忽略的五处</h3>
+          <p>整理蜜臂mv在细节层面的高频疏漏，包括过渡、留白与重点标注等，逐条说明影响与修正方式，让完成度在不大幅加成本的前提下提升。</p>
+        </article>
+        <article class="card" data-tags="入门 案例">
+          <span class="tagline">入门 · 案例</span>
+          <h3>蜜臂mv新手两周路线：从熟悉到独立</h3>
+          <p>把两周拆成六个小目标，每天只聚焦一件事，覆盖蜜臂mv的基础认知、资料整理与一次完整实践，节奏平缓，适合碎片时间。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的蜜臂mv内容，试试更短的关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">本周专题</span>
+        <h2>蜜臂mv本周专题：把“氛围感”落到具体做法</h2>
+        <p>氛围常被说得玄妙，但蜜臂mv的实践里，它其实由几个可控变量组成：光线、节奏、层次与一致性。本期专题逐项拆解。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="创作者在双屏设备前整理蜜臂mv专题素材的桌面" loading="lazy" width="900" height="675">
+        <div>
+          <h3>蜜臂mv专题拆解：四个变量决定整体观感</h3>
+          <p>光线决定情绪基调，节奏决定观看耐受度，层次决定信息密度，一致性决定长期识别。蜜臂mv本期专题用对照案例说明四者的相互牵制关系：一味提高层次会压缩节奏的呼吸感，过度追求一致性又会让内容失去区别度。</p>
+          <p>我们建议先锁定两种变量，再微调另外两种。多数情况下，先定节奏与光线，比先堆层次更容易得到稳定结果。专题末尾附有一份自检表，可在完成内容后逐项核对。</p>
+          <div class="feature-actions">
+            <button class="btn like-btn" type="button" data-liked="false" id="likeBtn">赞 <span id="likeCount">246</span></button>
+            <button class="btn fav-btn" type="button" data-faved="false" id="favBtn">收藏专题</button>
+            <button class="btn" type="button" id="copyLink">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">蜜臂mv实用指南</span>
+        <h2>四步走：完成一次顺畅的蜜臂mv体验</h2>
+        <p>指南不做泛泛而谈，而是把蜜臂mv的每次实践拆成可执行的四个阶段，并说明每个阶段的完成标志。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <b>第一步 · 准备</b>
+          <p>先明确本次蜜臂mv的目的：是熟悉流程、验证判断，还是完成一次完整输出。目的不同，准备的深度就不同，可以避免把时间耗在无关的细节上。</p>
+        </li>
+        <li>
+          <b>第二步 · 挑选</b>
+          <p>从蜜臂mv推荐清单中按标签缩小范围，控制在三条以内做对比。对比时只看两到三个关键差异点，多于三个反而会削弱判断力。</p>
+        </li>
+        <li>
+          <b>第三步 · 体验</b>
+          <p>记录体验过程中的三个节点：开始的感觉、中段的稳定度、结束时的收束。这三个节点构成蜜臂mv体验评价的基本骨架，比笼统的好或不好更有用。</p>
+        </li>
+        <li>
+          <b>第四步 · 复盘</b>
+          <p>把体验记录改写为三条结论：一条保持不变、一条需要改进、一条下次尝试。复盘写成可执行的句子，蜜臂mv的价值才能延续到下一次。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SCENE -->
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">场景与人群</span>
+        <h2>不同人群如何安排自己的蜜臂mv时间</h2>
+        <p>同样的蜜臂mv内容，对不同的人意味着不同的用法。以下按人群给出可参考的节奏建议。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <h3>学生读者</h3>
+          <p>时间碎片化，建议以单条蜜臂mv内容为单位，每次不超过两条，重点放在标签理解与要点摘录，累积判断经验。</p>
+        </article>
+        <article class="card">
+          <h3>职场新手</h3>
+          <p>适合按蜜臂mv指南的四步走完整走一遍，把复盘写成条目存档，三个月后回看会形成明显的进步曲线。</p>
+        </article>
+        <article class="card">
+          <h3>创作者</h3>
+          <p>更关注蜜臂mv专题的拆解方式，建议每期专题写一份自己的对照笔记，明确哪些做法可直接借用、哪些需要改造。</p>
+        </article>
+        <article class="card">
+          <h3>深度爱好者</h3>
+          <p>可以按主题做长期跟踪，为蜜臂mv案例建立索引，记录每次变化的原因，形成个人视角的观察档案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态速览</span>
+        <h2>蜜臂mv近期内容动态</h2>
+        <p>记录蜜臂mv近期的更新节点与值得关注的调整，帮助长期读者快速了解变化。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tagline">2026-11-28</span>
+          <h3>蜜臂mv推荐清单完成第二轮标签重排</h3>
+          <p>本次重排把原先重叠的标签合并为六组，标签含义更清晰。重排后筛选结果的数量更均匀，读者更容易在一次筛选内看到完整的候选范围。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">2026-11-19</span>
+          <h3>蜜臂mv指南新增“复盘写法”小节</h3>
+          <p>新增小节给出三种可直接套用的复盘句式，并把常见空泛表述列为反例，帮助读者把感受转成下次可使用的具体结论。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">2026-11-06</span>
+          <h3>蜜臂mv专题扩充对照案例至十二组</h3>
+          <p>扩充后的案例覆盖更宽的观感区间，四变量之间的牵制关系在极端取值下也能验证，便于读者对照自身情况找到相近的参照。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">2026-10-24</span>
+          <h3>蜜臂mv页面结构调整为可折叠问答</h3>
+          <p>问答区改为折叠式呈现，减少首屏长度，同时保留完整回答。搜索与标签逻辑保持不变，页面加载方式更轻。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于蜜臂mv的高频问题</h2>
+        <p>点击问题展开答案，再次点击收起。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜臂mv对新手友好吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>友好。蜜臂mv把入门内容单独成组，并按两周节奏拆成小目标，每次只处理一件事，门槛低且不易中途放弃。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜臂mv推荐清单多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>清单每周例行检查一次，重点条目的调整通常与专题同步发布，方便读者在一次访问中看到协调一致的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜臂mv的专题和指南有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>专题聚焦单一主题的深入解读，适合系统理解；指南聚焦操作流程，适合照做。两者互为补充，一起阅读效果更好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜臂mv内容可以分享给朋友吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。页面提供复制链接与分享提示，复制成功后会有明显提示，方便直接发送给需要的人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蜜臂mv的筛选数据会保留吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不会。筛选与搜索只在你当前浏览的页面内生效，关闭或刷新后恢复默认状态，不涉及内容保存。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>蜜臂mv</h4>
+        <p style="font-size:.9rem">蜜臂mv 是一个以整理与解读为核心的内容型品牌，长期维护推荐清单、主题专题与实用指南，让每次浏览都有清楚的方向。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#recommend">蜜臂mv推荐频道</a></li>
+          <li><a href="#feature">本周专题</a></li>
+          <li><a href="#guide">实用指南</a></li>
+          <li><a href="#news">动态速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#intro">认识蜜臂mv</a></li>
+          <li><a href="#scene">场景与人群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与反馈</h4>
+        <ul>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#feature">参与本周专题讨论</a></li>
+          <li><a href="#faq">提交你的问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜜臂mv · 内容专题与指南</span>
+      <span>蜜臂mv 推荐频道每周更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蜜臂mv",
+  "url":"https://example.com/",
+  "description":"蜜臂mv官方专题站，提供蜜臂mv推荐频道、蜜臂mv高光专题、蜜臂mv上手指南与常见问答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"蜜臂mv",
+  "description":"蜜臂mv 是以整理与解读为核心的内容型品牌，维护推荐清单、主题专题与实用指南。",
+  "slogan":"把内容讲清楚"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',String(open));
+    burger.textContent=open?'✕':'☰';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){a.classList.remove('active');});
+          var idx=sections.indexOf(en.target);
+          if(idx>-1)navLinks[idx].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var tagOk=currentTag==='all'||tags.indexOf(currentTag)>-1;
+      var kwOk=kw===''||text.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.getAttribute('data-liked')==='true';
+    var n=parseInt(likeCount.textContent,10);
+    if(liked){
+      likeBtn.setAttribute('data-liked','false');
+      likeCount.textContent=String(n-1);
+      toast('已取消点赞');
+    }else{
+      likeBtn.setAttribute('data-liked','true');
+      likeCount.textContent=String(n+1);
+      toast('感谢点赞，已记录你的认可');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var faved=favBtn.getAttribute('data-faved')==='true';
+    if(faved){
+      favBtn.setAttribute('data-faved','false');
+      favBtn.textContent='收藏专题';
+      toast('已取消收藏');
+    }else{
+      favBtn.setAttribute('data-faved','true');
+      favBtn.textContent='已收藏 ✓';
+      toast('已收藏本周蜜臂mv专题');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTop').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:'蜜臂mv · 内容专题站',url:url}).catch(function(){});
+    }else{
+      toast('分享链接：'+url.slice(0,42)+'…');
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var panel=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',String(open));
+      panel.style.maxHeight=open?(panel.scrollHeight+20)+'px':'0';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
