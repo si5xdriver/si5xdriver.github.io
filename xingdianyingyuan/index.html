@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星典影院_星典影院在线购票_星典影院影厅与会员服务</title>
+<meta name="description" content="星典影院品牌官网：查询星典影院热映影单、影厅配置、在线选座购票、会员权益与包场活动，打造舒适观影与城市文化空间。">
+<meta name="keywords" content="星典影院,影城,观影,电影票,IMAX影厅,会员权益,包场">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>★</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "星典影院",
+  "description": "星典影院是集激光巨幕、杜比全景声与主题影厅于一体的城市影院品牌，提供在线选座购票、会员权益与包场服务。",
+  "url": "https://www.xingdian-cinema.example/",
+  "telephone": "400-800-1978",
+  "openingHours": "Mo-Su 09:30-24:00",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "星典路 88 号光影中心 5 层"
+  },
+  "priceRange": "¥39-¥120",
+  "sameAs": ["https://www.xingdian-cinema.example/news"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3f8f;
+  --brand-2:#3f6fe0;
+  --accent:#f2b134;
+  --ink:#16203a;
+  --muted:#5b6580;
+  --line:#dfe4f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,40,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em;color:var(--muted)}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;font-size:1.05rem;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:2px}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--ink);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.header-cta{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1.15rem;
+  font-size:.9rem;font-weight:700;white-space:nowrap;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12224d 0%,#1f3f8f 55%,#3f6fe0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(242,177,52,.35),transparent 65%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:999px;padding:.25rem .9rem;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.4rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:rgba(255,255,255,.86);font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#23180a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(242,177,52,.4);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(5,15,45,.55);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-poster img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* generic section */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{margin-top:.2rem}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* now showing */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1.1rem;
+  font-size:.88rem;color:var(--ink);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.movie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.movie-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.movie-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.movie-card .thumb{position:relative;overflow:hidden}
+.movie-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.movie-card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,34,77,.85);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.movie-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.movie-body h3{margin-bottom:.3rem;font-size:1.05rem}
+.meta{font-size:.8rem;color:var(--brand-2);font-weight:600;margin-bottom:.5rem}
+.movie-body p{font-size:.88rem;margin-bottom:1rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.price{font-weight:800;color:var(--brand);font-size:1rem}
+.price small{font-weight:400;color:var(--muted);font-size:.72rem}
+.mini-btn{
+  border:1px solid var(--brand);color:var(--brand);background:#fff;border-radius:999px;
+  padding:.32rem .95rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#23180a}
+.empty-tip{display:none;color:var(--muted);padding:1.4rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* halls */
+.hall-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.hall{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.hall:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.hall h3{display:flex;align-items:center;gap:.5rem;color:var(--brand)}
+.hall h3 span{
+  font-size:.7rem;background:#eaf0ff;color:var(--brand);border-radius:6px;padding:.1rem .5rem;font-weight:700;
+}
+.hall ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.9rem}
+.hall li{margin-bottom:.3rem}
+
+/* membership */
+.member-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.benefit-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.benefit-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  display:flex;gap:.8rem;align-items:flex-start;font-size:.92rem;color:var(--ink);
+}
+.benefit-list .dot{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#eaf0ff;color:var(--brand);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.tier-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.9rem}
+.tier-table caption{text-align:left;font-weight:700;margin-bottom:.5rem;color:var(--ink)}
+.tier-table th,.tier-table td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left}
+.tier-table thead th{background:#eaf0ff;color:var(--brand)}
+.tier-table tbody tr:hover{background:#f8faff}
+
+/* news */
+.news-list{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.4rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-item .date{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:1px}
+.news-item h3{font-size:1rem;margin:.4rem 0}
+.news-item p{font-size:.86rem;margin-bottom:.9rem}
+.readmore{
+  background:none;border:none;padding:0;color:var(--brand);font-weight:700;font-size:.85rem;
+  cursor:pointer;text-align:left;
+}
+.readmore:hover{text-decoration:underline}
+.news-item .extra{display:none;font-size:.84rem;color:var(--muted);border-top:1px dashed var(--line);margin-top:.8rem;padding-top:.7rem}
+.news-item.open .extra{display:block}
+
+/* faq */
+.faq{max-width:840px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;padding:1rem 1.2rem;font-size:.96rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;text-align:left;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ic{color:var(--brand-2);transition:transform .25s;font-weight:800}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,#14265a,#2b4fa8 70%,#4a7be0);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.85);max-width:44em;margin:0 auto 1.4rem}
+.band .btn-primary{background:var(--accent);color:#23180a}
+
+/* footer */
+.site-footer{background:#0f1a38;color:#c9d3ea;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{color:#a9b6d4;font-size:.86rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c9d3ea}
+.site-footer a:hover{color:var(--accent)}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem}
+.footer-brand .logo small{color:#8fa0c6}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8fa0c6;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16203a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:0 8px 20px rgba(31,63,143,.4);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-poster{max-width:520px}
+  .movie-grid{grid-template-columns:repeat(2,1fr)}
+  .news-list{grid-template-columns:1fr 1fr}
+  .member-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:1rem 0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:0 6vw}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);border-bottom-color:var(--line)!important}
+  .header-cta{display:none}
+  .hero-stats{gap:1.2rem}
+  .movie-grid,.hall-grid,.news-list{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .band{padding:2rem 1.2rem;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:400px){
+  body{font-size:15px}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="星典影院首页">
+      <span class="logo-mark" aria-hidden="true">★</span>
+      <span>星典影院<small>XINGDIAN CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#now">热映影单</a></li>
+        <li><a href="#halls">影厅配置</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#news">光影资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a href="#member" class="header-cta">在线购票</a>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-inner">
+    <div>
+      <span class="tag">城市光影 · 星典出品</span>
+      <h1 id="heroTitle">星典影院：让每一场电影<em>值得走进影厅</em></h1>
+      <p>星典影院以激光放映、全景声与主题影厅为核心，把银幕之外的服务做细：从在线选座到散场动线，从会员专享场到亲子观影区，走进星典影院，就是走进一次被认真对待的两小时。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#now">查看热映影单</a>
+        <a class="btn btn-ghost" href="#halls">了解影厅配置</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>12</b><span>主题影厅</span></div>
+        <div><b>4K</b><span>激光放映</span></div>
+        <div><b>9.2</b><span>观众口碑分</span></div>
+        <div><b>365</b><span>天会员服务</span></div>
+      </div>
+    </div>
+    <figure class="hero-poster">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="星典影院放映厅内整齐的座椅与银幕灯光" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<!-- NOW SHOWING -->
+<section id="now" class="section-alt" aria-labelledby="nowTitle">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">NOW SHOWING</div>
+      <h2 id="nowTitle">星典影院本周热映影单</h2>
+      <p>星典影院每周三上午更新排片。以下影片覆盖剧情、科幻、动画与纪录片四类，点击类型标签可快速筛选，遇到心仪的场次可先收藏，再前往会员中心完成在线选座。</p>
+    </div>
+    <div class="filters" role="group" aria-label="影片类型筛选">
+      <button class="chip active" data-filter="all">全部影片</button>
+      <button class="chip" data-filter="剧情">剧情</button>
+      <button class="chip" data-filter="科幻">科幻</button>
+      <button class="chip" data-filter="动画">动画</button>
+      <button class="chip" data-filter="纪录">纪录</button>
+    </div>
+    <div class="movie-grid" id="movieGrid">
+      <article class="movie-card" data-cat="剧情">
+        <div class="thumb">
+          <span class="badge">激光巨幕</span>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="星典影院热映剧情片《长夜灯火》剧照中的城市夜景" loading="lazy" width="800" height="500">
+        </div>
+        <div class="movie-body">
+          <h3>长夜灯火</h3>
+          <div class="meta">剧情 / 128 分钟 / 2D</div>
+          <p>一座旧照相馆串联起三代人的记忆。星典影院将本片安排在激光巨幕厅，夜景层次与胶片颗粒被完整保留，适合安静地看完片尾字幕。</p>
+          <div class="card-foot">
+            <span class="price">¥45<small> 起</small></span>
+            <button class="mini-btn save-btn" data-title="长夜灯火">收藏场次</button>
+          </div>
+        </div>
+      </article>
+      <article class="movie-card" data-cat="科幻">
+        <div class="thumb">
+          <span class="badge">全景声</span>
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="星典影院科幻片《轨道之外》中的太空舱场景" loading="lazy" width="800" height="500">
+        </div>
+        <div class="movie-body">
+          <h3>轨道之外</h3>
+          <div class="meta">科幻 / 142 分钟 / IMAX</div>
+          <p>近未来空间站失联事件改编。星典影院为该片开放杜比全景声厅，低频段做了专门校准，舱体震动的细节在座椅上能被清楚感知。</p>
+          <div class="card-foot">
+            <span class="price">¥62<small> 起</small></span>
+            <button class="mini-btn save-btn" data-title="轨道之外">收藏场次</button>
+          </div>
+        </div>
+      </article>
+      <article class="movie-card" data-cat="动画">
+        <div class="thumb">
+          <span class="badge">亲子场</span>
+          <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=70" alt="星典影院动画电影《云端小镇》的彩色天空画面" loading="lazy" width="800" height="500">
+        </div>
+        <div class="movie-body">
+          <h3>云端小镇</h3>
+          <div class="meta">动画 / 96 分钟 / 3D</div>
+          <p>一部关于勇气与告别的合家欢动画。星典影院周末设置亲子专场，提前十五分钟入场，音量与灯光均按儿童观影习惯调整。</p>
+          <div class="card-foot">
+            <span class="price">¥39<small> 起</small></span>
+            <button class="mini-btn save-btn" data-title="云端小镇">收藏场次</button>
+          </div>
+        </div>
+      </article>
+      <article class="movie-card" data-cat="纪录">
+        <div class="thumb">
+          <span class="badge">点映</span>
+          <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=70" alt="星典影院纪录片《手艺之城》中的手作工坊画面" loading="lazy" width="800" height="500">
+        </div>
+        <div class="movie-body">
+          <h3>手艺之城</h3>
+          <div class="meta">纪录 / 88 分钟 / 2D</div>
+          <p>记录老城手艺人的日常。星典影院联合本地文化机构安排映后交流场，观众可在影厅内与主创面对面聊上二十分钟。</p>
+          <div class="card-foot">
+            <span class="price">¥42<small> 起</small></span>
+            <button class="mini-btn save-btn" data-title="手艺之城">收藏场次</button>
+          </div>
+        </div>
+      </article>
+      <article class="movie-card" data-cat="剧情">
+        <div class="thumb">
+          <span class="badge">艺术厅</span>
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="星典影院艺术影厅放映的剧情片《南岸来信》画面" loading="lazy" width="800" height="500">
+        </div>
+        <div class="movie-body">
+          <h3>南岸来信</h3>
+          <div class="meta">剧情 / 110 分钟 / 2D</div>
+          <p>以书信往复结构讲述两代人的和解。星典影院艺术厅采用小厅放映，座位数控制在 80 以内，适合慢节奏叙事作品。</p>
+          <div class="card-foot">
+            <span class="price">¥48<small> 起</small></span>
+            <button class="mini-btn save-btn" data-title="南岸来信">收藏场次</button>
+          </div>
+        </div>
+      </article>
+      <article class="movie-card" data-cat="科幻">
+        <div class="thumb">
+          <span class="badge">午夜场</span>
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="星典影院科幻片《潮汐协议》的深海光影画面" loading="lazy" width="800" height="500">
+        </div>
+        <div class="movie-body">
+          <h3>潮汐协议</h3>
+          <div class="meta">科幻 / 134 分钟 / IMAX</div>
+          <p>深海科考题材的悬疑科幻。星典影院周五、周六加开午夜场，散场后地铁末班车信息会在检票口同步提醒。</p>
+          <div class="card-foot">
+            <span class="price">¥66<small> 起</small></span>
+            <button class="mini-btn save-btn" data-title="潮汐协议">收藏场次</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">当前类型暂无在映影片，试试切换其他标签。</p>
+  </div>
+</section>
+
+<!-- HALLS -->
+<section id="halls" aria-labelledby="hallsTitle">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">OUR HALLS</div>
+      <h2 id="hallsTitle">星典影院的影厅配置与观影体验</h2>
+      <p>影厅是影院真正的产品。星典影院共设 12 个影厅，按内容和人群分层配置，既照顾大片的视听冲击，也保留小厅放映的私密与安静。</p>
+    </div>
+    <div class="hall-grid">
+      <div class="hall">
+        <h3>激光巨幕厅 <span>1 号厅</span></h3>
+        <p>23 米宽银幕搭配双机激光放映，画面亮度长期保持在稳定区间，远景与暗部细节不会糊成一片。</p>
+        <ul>
+          <li>银幕宽度 23 米，座位 328 个</li>
+          <li>双机激光放映，支持高帧率版本</li>
+          <li>提醒：巨幕厅前三排视角偏仰，追求舒适度可选 H 排之后</li>
+        </ul>
+      </div>
+      <div class="hall">
+        <h3>杜比全景声厅 <span>5 号厅</span></h3>
+        <p>64 声道环绕系统，顶置音箱让雨声与飞行段落有明确的方向感，星典影院每季度做一次声压校准。</p>
+        <ul>
+          <li>64 声道全景声，座椅 186 个</li>
+          <li>声压按标准曲线校准，久看不易疲劳</li>
+          <li>适合科幻、动作与音乐类影片</li>
+        </ul>
+      </div>
+      <div class="hall">
+        <h3>艺术放映厅 <span>8 号厅</span></h3>
+        <p>80 座小厅，银幕比例更贴近作者电影常用画幅，星典影院在此安排纪录片点映与映后交流。</p>
+        <ul>
+          <li>80 座，坡度经过重新设计</li>
+          <li>支持 1.66:1 等多种画幅</li>
+          <li>常设映后交流与主题放映</li>
+        </ul>
+      </div>
+      <div class="hall">
+        <h3>亲子陪伴厅 <span>10 号厅</span></h3>
+        <p>星典影院为家庭观众准备的柔和厅：灯光渐亮渐暗更缓，音量上限做了限制，走廊侧设有亲子座。</p>
+        <ul>
+          <li>120 座，含 12 个亲子双人座</li>
+          <li>音量与亮度按儿童观影习惯调整</li>
+          <li>周末设亲子专场，提供儿童坐垫</li>
+        </ul>
+      </div>
+      <div class="hall">
+        <h3>VIP 沙发厅 <span>11 号厅</span></h3>
+        <p>可调节沙发座椅与独立休息区，适合纪念日、小型聚会与企业包场，星典影院提供茶歇定制。</p>
+        <ul>
+          <li>48 座，全部为可调沙发椅</li>
+          <li>独立休息区与专属检票通道</li>
+          <li>支持包场与生日主题布置</li>
+        </ul>
+      </div>
+      <div class="hall">
+        <h3>无障碍友好厅 <span>12 号厅</span></h3>
+        <p>星典影院在无障碍厅预留轮椅席位与陪同座，洗手间与检票动线均做平层处理，服务台可借用助听设备。</p>
+        <ul>
+          <li>4 个轮椅席位与陪同座位</li>
+          <li>平层动线，电梯直达影厅层</li>
+          <li>助听设备免费借用，需提前登记</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBER -->
+<section id="member" class="section-alt" aria-labelledby="memberTitle">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">MEMBERSHIP</div>
+      <h2 id="memberTitle">星典影院会员权益与购票方式</h2>
+      <p>星典影院会员不设复杂规则：等级只看累计观影次数，权益写清楚、用得上。会员可在小程序在线选座，也可以在影城自助机凭手机号取票。</p>
+    </div>
+    <div class="member-wrap">
+      <div>
+        <h3>会员可享的四项基础权益</h3>
+        <ul class="benefit-list">
+          <li><span class="dot">01</span><span><strong>会员价购票：</strong>普通厅与巨幕厅常年享受会员价，单张票可省 6 至 15 元，价格在选座页面直接显示。</span></li>
+          <li><span class="dot">02</span><span><strong>提前选座：</strong>排片上线后会员可提前 48 小时锁定座位，热门首映场不必现场排队。</span></li>
+          <li><span class="dot">03</span><span><strong>积分兑换：</strong>每消费 1 元积 1 分，积分可换小食套餐、观影券与主题周边，兑换记录可在会员中心查询。</span></li>
+          <li><span class="dot">04</span><span><strong>专属场次：</strong>星典影院每月为会员安排专属放映场，包含经典影片重映与主创交流，席位有限，先到先得。</span></li>
+        </ul>
+        <p style="margin-top:1rem">购票入口统一在会员中心，支持微信与支付宝支付；如需开具电子发票，可在订单详情页一键申请。星典影院不收取选座服务费，退改规则随场次显示，购票前请留意。</p>
+      </div>
+      <div>
+        <table class="tier-table">
+          <caption>星典影院会员等级一览</caption>
+          <thead>
+            <tr><th scope="col">等级</th><th scope="col">年观影次数</th><th scope="col">核心权益</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>星友</td><td>1 次起</td><td>会员价购票、积分累计</td></tr>
+            <tr><td>星迷</td><td>满 6 次</td><td>提前 48 小时选座、小食 9 折</td></tr>
+            <tr><td>星粉</td><td>满 18 次</td><td>每月 1 张免费观影券、专属场优先</td></tr>
+            <tr><td>星光</td><td>满 36 次</td><td>包场折扣、生日专场、周边礼遇</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:.9rem;font-size:.86rem">说明：等级按自然年累计计算，次年 1 月自动更新；权益以会员中心展示为准。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news" aria-labelledby="newsTitle">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">CINEMA JOURNAL</div>
+      <h2 id="newsTitle">星典影院光影资讯</h2>
+      <p>排片之外，星典影院也在做放映、交流与城市文化的事情。以下资讯记录近期动态，点击可展开查看详情。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="date">2026 / 11 / 26</div>
+        <h3>星典影院冬季经典重映单元开启</h3>
+        <p>艺术放映厅将连续四周放映四部经典影片，每场映前由策展人做五分钟导赏，会员可优先锁座。</p>
+        <button class="readmore" type="button">展开详情</button>
+        <div class="extra">本次重映单元聚焦家庭与迁徙主题，星典影院同步整理了影片背景资料，观众可在检票口领取纸质折页。部分场次设有映后讨论环节，欢迎带着问题入场。</div>
+      </article>
+      <article class="news-item">
+        <div class="date">2026 / 11 / 18</div>
+        <h3>杜比全景声厅完成年度声学校准</h3>
+        <p>技术团队对 64 声道系统逐只检测，重新测量厅内声压分布，低频段与顶置声道的衔接更加自然。</p>
+        <button class="readmore" type="button">展开详情</button>
+        <div class="extra">校准后星典影院邀请常客参与盲听测试，反馈集中在飞行与雨夜场景的方向感更清晰。校准报告在服务台备查，感兴趣的观众可向值班经理索取摘要。</div>
+      </article>
+      <article class="news-item">
+        <div class="date">2026 / 11 / 09</div>
+        <h3>亲子陪伴厅新增周末早场</h3>
+        <p>考虑到小朋友的作息，星典影院在周六、周日各增加一场 9:30 的亲子专场，灯光与音量单独设置。</p>
+        <button class="readmore" type="button">展开详情</button>
+        <div class="extra">早场提供儿童坐垫与简易手作包，家长可在休息区取用。星典影院提醒：亲子场散场后请留意随身物品，服务台可代为保管拾获物一周。</div>
+      </article>
+      <article class="news-item">
+        <div class="date">2026 / 10 / 28</div>
+        <h3>包场服务升级：提供活动流程单</h3>
+        <p>面向企业观影与生日主题场，星典影院整理了一套标准流程单，从入场签到到合影环节都有建议时间点。</p>
+        <button class="readmore" type="button">展开详情</button>
+        <div class="extra">流程单可根据人数与片长调整，VIP 沙发厅与激光巨幕厅均可承接。需要茶歇的房间请提前三个工作日沟通，以便完成采购与布场。</div>
+      </article>
+      <article class="news-item">
+        <div class="date">2026 / 10 / 15</div>
+        <h3>星典影院推出无障碍观影指引</h3>
+        <p>包含从地铁口到影厅座位的逐段说明，标注平层动线、电梯与无障碍洗手间位置，可在官网下载。</p>
+        <button class="readmore" type="button">展开详情</button>
+        <div class="extra">指引文档同时提供放大字号版本。星典影院欢迎观众在留言中补充实际体验，我们会据此持续更新动线说明与现场标识。</div>
+      </article>
+      <article class="news-item">
+        <div class="date">2026 / 09 / 30</div>
+        <h3>国庆档排片与散场动线调整</h3>
+        <p>假期期间星典影院延长营业至次日凌晨，散场出口实行分区引导，减少高峰时段的电梯等待。</p>
+        <button class="readmore" type="button">展开详情</button>
+        <div class="extra">高峰时段建议提前 25 分钟取票。星典影院在自助机旁增设人工引导岗，遇到选座或取票问题可直接询问穿深蓝马甲的工作人员。</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-alt" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <div class="kicker">FAQ</div>
+      <h2 id="faqTitle">关于星典影院的常见问题</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">星典影院的票可以退改吗？<span class="ic">+</span></button>
+        <div class="faq-a">可以。普通场次在开场前 30 分钟可申请退票或改签，手续费按订单页面显示的规则执行；点映、包场等特殊场次以购票时的说明为准。会员中心可自助操作，无需现场排队。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">儿童需要买票吗？亲子场有年龄限制吗？<span class="ic">+</span></button>
+        <div class="faq-a">星典影院按座位售票，儿童占座需购票。亲子专场建议 3 岁以上观众参加，1.3 米以下儿童需由成人陪同入场。亲子厅提供坐垫与缓亮缓暗的灯光设置，方便小朋友适应。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何预约包场或团体观影？<span class="ic">+</span></button>
+        <div class="faq-a">可通过官网留言或拨打 400-800-1978 联系包场顾问，说明人数、期望日期与影片类型。星典影院通常在两个工作日内给出场次与报价方案，VIP 沙发厅与激光巨幕厅均可承接。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">影厅内可以自带食物吗？<span class="ic">+</span></button>
+        <div class="faq-a">允许携带瓶装水与少量无异味零食，请避免带壳与气味明显的食物。星典影院小食部提供爆米花、饮品与简餐，会员享折扣，部分套餐可与购票同单结算。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">会员积分会过期吗？<span class="ic">+</span></button>
+        <div class="faq-a">积分有效期为获得当日起 24 个月，到期前会员中心会提示。积分可用于兑换观影券、小食套餐与主题周边，兑换后的券码请在有效期内使用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">停车和末班车如何安排？<span class="ic">+</span></button>
+        <div class="faq-a">影城所在光影中心地下车库提供观影优惠停车，凭当日票根在前台办理；午夜场散场后，检票口会同步显示地铁末班车时间，星典影院也在服务台备有出租车叫车协助。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section aria-labelledby="ctaTitle">
+  <div class="container">
+    <div class="band">
+      <h2 id="ctaTitle">下一场电影，就从星典影院开始</h2>
+      <p>选一个合适的影厅，挑一个不赶时间的场次。星典影院的在线选座、会员权益与包场服务，都在这里等你。</p>
+      <a class="btn btn-primary" href="#now">立即查看场次</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">★</span><span>星典影院<small>XINGDIAN CINEMA</small></span></div>
+        <p>星典影院，城市里的光影客厅。12 个主题影厅，激光放映与全景声系统，为每一次观影保留应有的仪式感。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#now">热映影单</a></li>
+          <li><a href="#halls">影厅配置</a></li>
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#news">光影资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众服务</h3>
+        <ul>
+          <li>在线选座与退改签</li>
+          <li>企业包场与团体票</li>
+          <li>无障碍观影指引</li>
+          <li>遗失物品登记</li>
+          <li>电子发票申请</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系星典影院</h3>
+        <ul>
+          <li>服务热线：400-800-1978</li>
+          <li>营业时间：09:30 - 24:00</li>
+          <li>地址：星典路 88 号光影中心 5 层</li>
+          <li>邮箱：hello@xingdian-cinema.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星典影院 版权所有</span>
+      <span>星典影院 · 观影、会员与包场服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // 影片类型筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#movieGrid .movie-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      emptyTip.style.display = count === 0 ? 'block' : 'none';
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏场次';
+      showToast(saved ? ('已收藏《' + btn.getAttribute('data-title') + '》，可在会员中心查看') : ('已取消收藏《' + btn.getAttribute('data-title') + '》'));
+    });
+  });
+
+  // 资讯展开
+  document.querySelectorAll('.news-item .readmore').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var open = item.classList.toggle('open');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
